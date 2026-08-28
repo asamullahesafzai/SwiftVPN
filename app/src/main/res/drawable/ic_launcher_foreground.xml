@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Shield Halo Glow -->
+    <path
+        android:pathData="M54,22 C67,22 79,27 79,38 C79,59 66,74 54,84 C42,74 29,59 29,38 C29,27 41,22 54,22 Z"
+        android:strokeWidth="3.5"
+        android:strokeColor="#4000E5FF"
+        android:fillColor="#22003852" />
+    <!-- Inner Shield Border -->
+    <path
+        android:pathData="M54,26 C64.5,26 74,30 74,39 C74,56 63.5,69 54,78 C44.5,69 34,56 34,39 C34,30 43.5,26 54,26 Z"
+        android:strokeWidth="2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:startX="34"
+                android:startY="26"
+                android:endX="74"
+                android:endY="78"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF00F5D4" />
+                <item android:offset="1.0" android:color="#FF0096FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Speed Lightning Bolt in the Center -->
+    <path
+        android:pathData="M57,33 L45,51 L53,51 L49,69 L63,49 L55,49 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="45"
+                android:startY="33"
+                android:endX="63"
+                android:endY="69"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFFFFF" />
+                <item android:offset="0.3" android:color="#FF00F5D4" />
+                <item android:offset="1.0" android:color="#FF00B4D8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>
+

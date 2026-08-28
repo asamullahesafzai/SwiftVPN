@@ -1,0 +1,6 @@
+{
+  "name": "SwiftVPN",
+  "description": "Free VPN. Fast everywhere. High-speed WireGuard tunnel with real-time ping, load metrics, multi-country servers, Kill Switch, and Split Tunneling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
