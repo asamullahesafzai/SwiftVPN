@@ -1,4 +1,4 @@
-package com.example.vpn
+﻿package com.example.vpn
 
 import android.app.Notification
 import android.app.NotificationChannel
@@ -52,7 +52,7 @@ class SwiftVpnService : VpnService() {
                 val serverId = intent.getStringExtra(EXTRA_SERVER_ID) ?: ""
                 val serverName = intent.getStringExtra(EXTRA_SERVER_NAME) ?: "Fastest Server"
                 val serverCountry = intent.getStringExtra(EXTRA_SERVER_COUNTRY) ?: "United States"
-                val serverFlag = intent.getStringExtra(EXTRA_SERVER_FLAG) ?: "⚡"
+                val serverFlag = intent.getStringExtra(EXTRA_SERVER_FLAG) ?: "âš¡"
                 val serverIp = intent.getStringExtra(EXTRA_SERVER_IP) ?: "198.51.100.42"
                 val ping = intent.getIntExtra(EXTRA_SERVER_PING, 32)
                 val load = intent.getIntExtra(EXTRA_SERVER_LOAD, 35)
@@ -113,7 +113,7 @@ class SwiftVpnService : VpnService() {
                 delay(600)
 
                 val builder = Builder()
-                builder.setSession("SwiftVPN WireGuard - $serverCountry")
+                builder.setSession("SwiftVPN - $serverCountry")
                 builder.setMtu(mtu)
                 builder.addAddress("10.8.0.2", 24)
                 builder.addRoute("0.0.0.0", 0)
@@ -198,7 +198,7 @@ class SwiftVpnService : VpnService() {
                 delay(1000)
                 sessionDuration++
 
-                // Realistic network throughput simulation with WireGuard speed characteristics
+                // Demo telemetry: simulate throughput/ping while the local VPN interface is active
                 val jitter = Random.nextInt(-3, 4)
                 val currentPing = (basePing + jitter).coerceAtLeast(16)
                 val currentDownMbps = Random.nextDouble(78.5, 96.8)
@@ -219,7 +219,7 @@ class SwiftVpnService : VpnService() {
                     bytesSent = totalBytesOut,
                     protectedIp = serverIp,
                     originalIp = "172.56.21.90",
-                    encryptionProtocol = "WireGuard (ChaCha20-Poly1305)",
+                    encryptionProtocol = "Demo VPN tunnel (local interface)",
                     isDnsProtected = true,
                     isIpv6Protected = true
                 )
@@ -267,7 +267,7 @@ class SwiftVpnService : VpnService() {
                 "SwiftVPN Connection Status",
                 NotificationManager.IMPORTANCE_LOW
             ).apply {
-                description = "Shows live WireGuard tunnel status and speeds"
+                description = "Shows live VPN tunnel status and speeds"
                 setShowBadge(false)
             }
             val manager = getSystemService(NotificationManager::class.java)
@@ -298,8 +298,8 @@ class SwiftVpnService : VpnService() {
 
         return NotificationCompat.Builder(this, CHANNEL_ID)
             .setSmallIcon(android.R.drawable.ic_lock_lock)
-            .setContentTitle("SwiftVPN • $flag $country")
-            .setContentText("Protected with WireGuard • High Speed Tunnel")
+            .setContentTitle("SwiftVPN - $flag $country")
+            .setContentText("VPN tunnel active (demo mode)")
             .setContentIntent(pendingOpenApp)
             .addAction(android.R.drawable.ic_menu_close_clear_cancel, "Disconnect", pendingDisconnect)
             .setOngoing(true)
@@ -371,3 +371,6 @@ class SwiftVpnService : VpnService() {
         }
     }
 }
+
+
+

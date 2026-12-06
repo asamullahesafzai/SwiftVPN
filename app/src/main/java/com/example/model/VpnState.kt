@@ -1,4 +1,4 @@
-package com.example.model
+﻿package com.example.model
 
 enum class ConnectionStatus {
     DISCONNECTED,
@@ -36,7 +36,7 @@ data class VpnSessionStats(
     val bytesSent: Long = 0L,
     val protectedIp: String = "198.51.100.42",
     val originalIp: String = "172.56.21.90",
-    val encryptionProtocol: String = "WireGuard (ChaCha20-Poly1305)",
+    val encryptionProtocol: String = "Demo tunnel (no real crypto backend)",
     val isDnsProtected: Boolean = true,
     val isIpv6Protected: Boolean = true
 ) {
@@ -81,3 +81,4 @@ data class VpnSettings(
     val autoSelectFastest: Boolean = true,
     val keepAliveSeconds: Int = 25
 )
+

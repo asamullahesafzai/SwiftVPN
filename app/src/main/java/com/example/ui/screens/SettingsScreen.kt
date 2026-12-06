@@ -1,4 +1,4 @@
-package com.example.ui.screens
+﻿package com.example.ui.screens
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.background
@@ -360,7 +360,7 @@ fun SettingsScreen(
 
         Spacer(modifier = Modifier.height(10.dp))
 
-        // DNS & WireGuard MTU settings
+        // DNS & MTU settings (demo)
         SettingsGroupCard {
             // DNS Selection Row
             Row(
@@ -450,7 +450,7 @@ fun SettingsScreen(
                                     fontWeight = FontWeight.SemiBold
                                 )
                                 Text(
-                                    text = "${option.primaryIp}, ${option.secondaryIp} • ${option.description}",
+                                    text = "${option.primaryIp}, ${option.secondaryIp} â€¢ ${option.description}",
                                     color = TextMuted,
                                     fontSize = 11.sp
                                 )
@@ -462,7 +462,7 @@ fun SettingsScreen(
 
             HorizontalDivider(color = CyberCardBorder, thickness = 0.8.dp)
 
-            // WireGuard MTU Selector
+            // MTU selector (demo)
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -493,7 +493,7 @@ fun SettingsScreen(
 
                     Column {
                         Text(
-                            text = "WireGuard MTU Size",
+                            text = "Tunnel MTU size",
                             color = TextWhite,
                             fontSize = 14.sp,
                             fontWeight = FontWeight.SemiBold
@@ -664,10 +664,11 @@ private fun PrivacyPromiseCard(modifier: Modifier = Modifier) {
         Spacer(modifier = Modifier.height(6.dp))
 
         Text(
-            text = "SwiftVPN is completely free with no account or email required. We do not track, log, or store your browsing activity or traffic. All connections are secured end-to-end via state-of-the-art WireGuard cryptography.",
+            text = "SwiftVPN is completely free with no account or email required. We do not track, log, or store your browsing activity or traffic. This demo does not implement a real encrypted VPN backend.",
             color = TextMuted,
             fontSize = 12.sp,
             lineHeight = 16.sp
         )
     }
 }
+
