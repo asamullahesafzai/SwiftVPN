@@ -1,4 +1,4 @@
-package com.example.ui.components
+﻿package com.example.ui.components
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -91,7 +91,7 @@ fun SpeedTestBottomSheet(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Text(
-                    text = "⚡ Speed & Latency Test",
+                    text = "âš¡ Speed & Latency Test",
                     color = TextWhite,
                     fontSize = 18.sp,
                     fontWeight = FontWeight.Bold
@@ -130,7 +130,7 @@ fun SpeedTestBottomSheet(
                     Spacer(modifier = Modifier.height(16.dp))
 
                     Text(
-                        text = "Testing WireGuard Node Throughput...",
+                        text = "Testing VPN Node Throughput (demo)...",
                         color = TextWhite,
                         fontSize = 14.sp,
                         fontWeight = FontWeight.Medium
@@ -308,3 +308,4 @@ private fun SpeedResultMetric(
         )
     }
 }
+
