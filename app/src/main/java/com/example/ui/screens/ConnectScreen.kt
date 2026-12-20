@@ -1,4 +1,4 @@
-package com.example.ui.screens
+﻿package com.example.ui.screens
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -86,7 +86,7 @@ fun ConnectScreen(
             .padding(horizontal = 20.dp, vertical = 8.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        // "⚡ Fastest Server" Quick Option Card
+        // "âš¡ Fastest Server" Quick Option Card
         FastestServerToggleBar(
             isFastestAutoMode = isFastestAutoMode,
             onToggle = onToggleFastestAuto,
@@ -181,7 +181,7 @@ private fun FastestServerToggleBar(
 
             Column {
                 Text(
-                    text = "⚡ Fastest Server",
+                    text = "âš¡ Fastest Server",
                     color = TextWhite,
                     fontSize = 14.sp,
                     fontWeight = FontWeight.Bold
@@ -259,12 +259,12 @@ private fun SelectedServerCard(
 
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text(
-                    text = "WireGuard Tunnel",
+                    text = "VPN Tunnel (Demo)",
                     color = TextMuted,
                     fontSize = 11.sp
                 )
                 Spacer(modifier = Modifier.width(6.dp))
-                Text(text = "•", color = TextMuted, fontSize = 11.sp)
+                Text(text = "â€¢", color = TextMuted, fontSize = 11.sp)
                 Spacer(modifier = Modifier.width(6.dp))
                 Text(
                     text = "${server.pingMs} ms",
@@ -273,7 +273,7 @@ private fun SelectedServerCard(
                     fontWeight = FontWeight.SemiBold
                 )
                 Spacer(modifier = Modifier.width(6.dp))
-                Text(text = "•", color = TextMuted, fontSize = 11.sp)
+                Text(text = "â€¢", color = TextMuted, fontSize = 11.sp)
                 Spacer(modifier = Modifier.width(6.dp))
                 Text(
                     text = "${server.loadPercent}% Load",
@@ -312,10 +312,10 @@ private fun SecurityBadgesRow(
         modifier = modifier,
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
-        // WireGuard Encryption
+        // Tunnel info (demo)
         SecurityPill(
             icon = Icons.Default.Lock,
-            label = "WireGuard ChaCha20",
+            label = "Demo tunnel (no real WireGuard backend)",
             isActive = true,
             activeColor = NeonCyan,
             modifier = Modifier.weight(1f)
@@ -401,11 +401,11 @@ private fun FreeVpnBanner(modifier: Modifier = Modifier) {
             .padding(horizontal = 14.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
-        Text(text = "💰", fontSize = 18.sp)
+        Text(text = "ðŸ’°", fontSize = 18.sp)
         Spacer(modifier = Modifier.width(10.dp))
         Column {
             Text(
-                text = "100% Free Forever • No Account Required",
+                text = "100% Free Forever â€¢ No Account Required",
                 color = TextWhite,
                 fontSize = 12.sp,
                 fontWeight = FontWeight.Bold
@@ -418,3 +418,4 @@ private fun FreeVpnBanner(modifier: Modifier = Modifier) {
         }
     }
 }
+

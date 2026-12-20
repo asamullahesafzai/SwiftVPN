@@ -1,4 +1,4 @@
-package com.example.ui.components
+﻿package com.example.ui.components
 
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.FastOutSlowInEasing
@@ -201,7 +201,7 @@ fun VpnConnectButton(
                             letterSpacing = 1.5.sp
                         )
                         Text(
-                            text = "⚡ WireGuard",
+                            text = "âš¡ WireGuard",
                             color = CyberCyan.copy(alpha = 0.8f),
                             fontSize = 11.sp,
                             fontWeight = FontWeight.Medium
@@ -268,3 +268,4 @@ fun VpnConnectButton(
         }
     }
 }
+

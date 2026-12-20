@@ -1,4 +1,4 @@
-package com.example.model
+﻿package com.example.model
 
 enum class Region(val displayName: String) {
     ALL("All Regions"),
@@ -6,7 +6,7 @@ enum class Region(val displayName: String) {
     EUROPE("Europe"),
     ASIA_PACIFIC("Asia Pacific"),
     FAVORITES("Favorites"),
-    FASTEST("⚡ Fastest")
+    FASTEST("âš¡ Fastest")
 }
 
 enum class ServerLoadLevel {
@@ -24,7 +24,7 @@ data class VpnServer(
     val ipAddress: String,
     val pingMs: Int,
     val loadPercent: Int,
-    val protocol: String = "WireGuard",
+    val protocol: String = "Demo (local tunnel)",
     val region: Region,
     val downloadSpeedMbps: Double = 87.0,
     val uploadSpeedMbps: Double = 24.0,
@@ -39,3 +39,4 @@ data class VpnServer(
             else -> ServerLoadLevel.HEAVY
         }
 }
+

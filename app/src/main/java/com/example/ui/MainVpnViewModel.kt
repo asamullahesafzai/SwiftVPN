@@ -1,4 +1,4 @@
-package com.example.ui
+﻿package com.example.ui
 
 import android.app.Application
 import android.content.Context
@@ -35,7 +35,7 @@ data class SpeedTestResult(
     val uploadSpeedMbps: Double,
     val serverTested: String,
     val packetLossPercent: Int = 0,
-    val ipShieldStatus: String = "Protected • WireGuard ChaCha20"
+    val ipShieldStatus: String = "Protected (demo tunnel)"
 )
 
 class MainVpnViewModel(application: Application) : AndroidViewModel(application) {
@@ -259,7 +259,7 @@ class MainVpnViewModel(application: Application) : AndroidViewModel(application)
                 uploadSpeedMbps = up,
                 serverTested = "${target.flagEmoji} ${target.city}, ${target.countryName}",
                 packetLossPercent = 0,
-                ipShieldStatus = "Secured • 0 Leaks"
+                ipShieldStatus = "Secured (demo tunnel)"
             )
 
             _isSpeedTestRunning.value = false
@@ -271,3 +271,6 @@ class MainVpnViewModel(application: Application) : AndroidViewModel(application)
         super.onCleared()
     }
 }
+
+
+
